@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <style>
+      *{
+        background-color: #6A5ACD;
+        color:white;
+      }
+    </style>
+  </head>
+  <body>
+    <div>
+      <center><h2>STUDENTS REGISTRATION FORM</h2></center>
+      <hr/>
+    </div>
+    <form>
+    <table>
+      <tr>
+        <th>Firstname</th>
+        <td><input type="text"><label>[max 30 characters a-z and A-Z]</label></td>
+      </tr>
+      <tr>
+        <th>Lastname</th>
+        <td><input type="text"><label>[max 30 characters a-z and A-Z]</label></td>
+      </tr>
+      <tr>
+        <th>Date of birth</th>
+        <td><input type="date"></td>
+      </tr>
+      <tr>
+        <th>Mobile Number</th>
+        <td><input type="number"><label>[10 digit numbe]</label></td>
+      </tr>
+      <tr>
+        <th>Mail id</th>
+        <td><input type="text"></td>
+      </tr>
+      <tr>
+        <th>Address</th>
+        <td><textarea name="address"></textarea></td>
+      </tr>
+      <tr>
+        <th>city</th>
+        <td> 
+          <select id="city" name="city">
+             <option value="mumbai">mumbai</option>
+             <option value="kolkata">kolkata</option>
+             <option value="goa">goa</option>
+             <option value="delhi">delhi</option>
+          </select>
+        </td>
+      </tr><tr>
+        <th>pincode</th>
+        <td><input type="number"><label>[6 digit numbe]</label></td>
+      </tr><tr>
+        <th>state</th>
+        <td>
+          <select id="state" name="state">
+             <option value="west bengal">west Bengal</option>
+             <option value="bihar">Bihar</option>
+             <option value="goa">goa</option>
+             <option value="delhi">delhi</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <th>country</th>
+        <td>
+          <select id="country" name="country">
+             <option value="india">India</option>
+             <option value="nepal">Nepal</option>
+             <option value="fiji">Fiji</option>
+             <option value="usa">USA</option>
+          </select>
+        </td>
+      </tr>
+      <tr>
+        <th>Gender</th>
+        <td><input type="radio" name="gender">male<input type="radio" name="gender">female</td>
+      </tr>
+      <tr>
+        <th>hobby</th>
+        <td><input type="radio">cricket<input type="radio">drawing
+         <input type="radio">singing<input type="radio">dancing</td>
+      </tr>
+      <tr>
+        <th>course Applyed for</th>
+        <td><input type="radio">BCA<input type="radio">MBBS
+         <input type="radio">BBA<input type="radio">MBA</td>
+      </tr>
+      
+    </table>
+    <button>submit</button> 
+    <button>reset</button>
+    </form>
+  </body>
+</html>

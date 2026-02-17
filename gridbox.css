@@ -1,0 +1,27 @@
+/* *{
+    margin: 0;
+    padding: 0;
+} */
+.container {
+  background-color: aqua;
+  display: grid;
+  height: 100vh;
+}
+.box1 {
+  background-color: bisque;
+  grid-column: 1/2;
+}
+.box2 {
+  background-color: rgb(234, 136, 16);
+ grid-row:1/4
+}
+.box3 {
+  background-color: rgb(55, 185, 73);
+}
+.box4 {
+  background-color: rgb(158, 37, 108);
+}
+.box5 {
+  background-color: rgb(94, 69, 157);
+   grid-column: 1/2;
+}
